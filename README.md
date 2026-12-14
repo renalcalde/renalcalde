@@ -3,7 +3,7 @@
 I turns messy data into clear, actionable insights. With a background in customer-facing roles and academic research, I pair technical skills with a strong understanding of human behavior and operational workflow. 
 
 ### 📁 Portfolio
-Explore my personal data projects in my [portfolio](https://github.com/renalcalde/Data-Portfolio)
+Explore my personal data projects in my [portfolio](https://github.com/renalcalde/data-portfolio)
 
 ### 🛠️ Tools
 - **Language:** SQL, Python, R, HTML, CSS, JavaScript

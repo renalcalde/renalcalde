@@ -1,6 +1,8 @@
 ## Hi, I'm Ren 👋
 
-I turns messy data into clear, actionable insights. With a background in customer-facing roles and academic research, I pair technical skills with a strong understanding of human behavior and operational workflow. 
+My background in research and customer service roles developed my strength in identifying problems and finding practical solutions.
+
+I'm targeting research and operations roles where I can leverage this skill to support evidence-based decisions and improve operational efficiency.
 
 ### 📁 Portfolio
 Explore my personal data projects in my [portfolio](https://github.com/renalcalde/data-portfolio)

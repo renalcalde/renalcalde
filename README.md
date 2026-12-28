@@ -1,8 +1,8 @@
 ## Hi, I'm Ren 👋
 
-My background in research and customer service roles developed my strength in identifying problems and finding practical solutions.
+Years of listening to people taught me to spot the problem behind a request.
 
-I'm targeting research and operation data roles where I can leverage this skill to support evidence-based decisions and improve operational efficiency.
+Now I apply that mindset to turning messy data into practical solutions.
 
 ### 📁 Portfolio
 Explore my personal data projects in my [portfolio](https://github.com/renalcalde/data-portfolio)

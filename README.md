@@ -1,6 +1,7 @@
 ## Hi, I'm Ren 👋
 <br>
-Years of listening to people taught me to spot the problem behind a request. <br>
+Years of listening to people taught me to spot the problem behind a request.
+
 Now I apply that mindset to turning messy data into practical solutions.
 
 ### 📁 Portfolio

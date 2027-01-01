@@ -5,13 +5,13 @@ I have a BS in Cognitive Science (Computational Emphasis) and a minor in Psychol
 Years in customer service taught me to spot the problem behind a request. Research sparked my curiosity about how data can help solve it. Now I use SQL, Python, and Tableau to uncover patterns in data that point to practical improvements.
 
 ### 📁 Portfolio
-Explore my personal data analytic projects in my [portfolio](https://github.com/renalcalde/data-portfolio)
+Explore my data analytics projects in my [portfolio](https://github.com/renalcalde/data-portfolio)
 
 ### 🛠️ Tools
-- **Language:** SQL, Python, R, HTML, CSS, JavaScript
-- **Database:** PostgreSQL
+- **Languages:** SQL, Python, R
+- **Databases:** PostgreSQL
 - **Visualization:** Tableau
-- **Spreadsheet:** Excel, Google sheets
+- **Spreadsheets:** Excel, Google sheets
 
 ### ✉️ Connect with Me
 - [Linkedin](https://www.linkedin.com/in/renalcalde/)

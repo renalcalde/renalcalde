@@ -1,10 +1,6 @@
 ## Hi, I'm REN 👋
 
-Years in customer service taught me to spot the problem behind a request. 
-
-Research sparked my curiosity about how data can help solve it. 
-
-Now I explore messy data to uncover better solutions.
+Years in customer service taught me to spot the problem behind a request. Research sparked my curiosity about how data can help solve it. Now I explore messy data to uncover better solutions.
 
 ### 📁 Portfolio
 Explore my personal data projects in my [portfolio](https://github.com/renalcalde/data-portfolio)

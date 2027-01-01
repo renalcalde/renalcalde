@@ -1,6 +1,7 @@
-## Hi, I'm Ren 👋
+## Hi, I'm REN 👋
 
-Years in customer service taught me to spot the problem behind a request. Research sparked my curiosity about how data can help solve it.
+Years in customer service taught me to spot the problem behind a request. 
+Research sparked my curiosity about how data can help solve it.
 
 ### 📁 Portfolio
 Explore my personal data projects in my [portfolio](https://github.com/renalcalde/data-portfolio)
